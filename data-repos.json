@@ -1,0 +1,212 @@
+﻿[
+    {
+        "name":  "chatslovelys",
+        "desc":  "A peer-to-peer chat app for privacy-conscious users, with the features you expect from a modern messenger.",
+        "lang":  "JavaScript",
+        "stars":  0,
+        "topics":  [
+                       "chat",
+                       "javascript",
+                       "messaging",
+                       "p2p",
+                       "privacy",
+                       "webrtc"
+                   ],
+        "homepage":  null,
+        "pushed":  "2026-12-01T23:36:15Z",
+        "size":  2,
+        "fork":  false
+    },
+    {
+        "name":  "codeshare-platform",
+        "desc":  "Real-time collaborative code sharing and editing in the browser.",
+        "lang":  "TypeScript",
+        "stars":  0,
+        "topics":  [
+                       "code-editor",
+                       "collaboration",
+                       "react",
+                       "realtime",
+                       "typescript"
+                   ],
+        "homepage":  "https://codeshares-swart.vercel.app",
+        "pushed":  "2026-12-01T23:36:18Z",
+        "size":  114,
+        "fork":  false
+    },
+    {
+        "name":  "HeyBrowser",
+        "desc":  "A lightweight cross-platform browser built with Flutter - fast, private and low on resources.",
+        "lang":  "Dart",
+        "stars":  0,
+        "topics":  [
+                       "android",
+                       "browser",
+                       "dart",
+                       "flutter",
+                       "privacy",
+                       "windows"
+                   ],
+        "homepage":  null,
+        "pushed":  "2026-08-10T01:42:33Z",
+        "size":  147,
+        "fork":  false
+    },
+    {
+        "name":  "heychats",
+        "desc":  null,
+        "lang":  "Kotlin",
+        "stars":  0,
+        "topics":  [
+
+                   ],
+        "homepage":  null,
+        "pushed":  "2026-12-01T23:42:47Z",
+        "size":  0,
+        "fork":  false
+    },
+    {
+        "name":  "heysongershtg",
+        "desc":  "HeySongers - free open-source music streaming for Android \u0026 Windows. Stream any song, download offline, no ads. A Spotify alternative built with Flutter.",
+        "lang":  null,
+        "stars":  3,
+        "topics":  [
+                       "android",
+                       "flutter",
+                       "flutter-app",
+                       "free-music-streaming",
+                       "music-player",
+                       "offline-music",
+                       "open-source",
+                       "spotify-alternative",
+                       "windows",
+                       "youtube-music"
+                   ],
+        "homepage":  null,
+        "pushed":  "2026-07-25T23:09:18Z",
+        "size":  35,
+        "fork":  false
+    },
+    {
+        "name":  "heyvoices",
+        "desc":  "Fully-local AI voice studio - clone any voice from a few seconds of audio or video, generate speech in 25+ languages, design new voices. 100% local, no cloud.",
+        "lang":  "TypeScript",
+        "stars":  0,
+        "topics":  [
+                       "ai-voice",
+                       "electron",
+                       "fastapi",
+                       "local-first",
+                       "text-to-speech",
+                       "tts",
+                       "voice-cloning"
+                   ],
+        "homepage":  null,
+        "pushed":  "2026-10-17T09:12:55Z",
+        "size":  4503,
+        "fork":  false
+    },
+    {
+        "name":  "puddiesgenies",
+        "desc":  "A web-based digital menu for restaurants - clean, mobile-first and easy to update.",
+        "lang":  "PHP",
+        "stars":  0,
+        "topics":  [
+                       "menu",
+                       "php",
+                       "restaurant",
+                       "web-app"
+                   ],
+        "homepage":  "https://puddisgenies.ct.ws/?i=1",
+        "pushed":  "2026-10-17T03:58:32Z",
+        "size":  369,
+        "fork":  false
+    },
+    {
+        "name":  "qlues",
+        "desc":  "An AI-powered IDE that runs entirely in the browser - write, explain and refactor code with AI.",
+        "lang":  null,
+        "stars":  0,
+        "topics":  [
+                       "ai",
+                       "code-editor",
+                       "ide",
+                       "javascript",
+                       "web-ide"
+                   ],
+        "homepage":  null,
+        "pushed":  "2026-08-20T06:42:34Z",
+        "size":  111,
+        "fork":  false
+    },
+    {
+        "name":  "sagaflow",
+        "desc":  "Self-hostable, multi-tenant workflow \u0026 saga orchestration engine (v8) with pluggable storage, compensation, SSE streaming and a React operator UI.",
+        "lang":  "TypeScript",
+        "stars":  0,
+        "topics":  [
+                       "distributed-systems",
+                       "hono",
+                       "react",
+                       "saga-orchestration",
+                       "self-hosted",
+                       "sqlite",
+                       "typescript",
+                       "workflow-engine"
+                   ],
+        "homepage":  "https://sagaflow.vercel.app",
+        "pushed":  "2026-11-17T07:18:25Z",
+        "size":  680,
+        "fork":  false
+    },
+    {
+        "name":  "siteaudit",
+        "desc":  "Audit any website\u0027s performance, SEO and technical health with clear, actionable reports.",
+        "lang":  "JavaScript",
+        "stars":  0,
+        "topics":  [
+                       "javascript",
+                       "performance",
+                       "seo",
+                       "web-tools",
+                       "website-audit"
+                   ],
+        "homepage":  "https://siteaudit-six.vercel.app/",
+        "pushed":  "2026-08-07T15:12:14Z",
+        "size":  600,
+        "fork":  false
+    },
+    {
+        "name":  "skilly",
+        "desc":  "Skilly - webtoons, stories and narration. A reading experience with built-in narration.",
+        "lang":  "HTML",
+        "stars":  0,
+        "topics":  [
+                       "html",
+                       "narration",
+                       "reading",
+                       "web-app",
+                       "webtoons"
+                   ],
+        "homepage":  null,
+        "pushed":  "2026-12-01T23:36:20Z",
+        "size":  7351,
+        "fork":  false
+    },
+    {
+        "name":  "ytapis",
+        "desc":  "A collection of YouTube API tools and helper utilities for search, metadata and media.",
+        "lang":  "Makefile",
+        "stars":  0,
+        "topics":  [
+                       "api",
+                       "tooling",
+                       "utilities",
+                       "youtube-api"
+                   ],
+        "homepage":  null,
+        "pushed":  "2026-08-09T22:14:55Z",
+        "size":  108236,
+        "fork":  false
+    }
+]

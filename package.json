@@ -1,0 +1,24 @@
+{
+  "name": "pgboyahpgr-commits",
+  "version": "1.0.0",
+  "description": "<!--   Profile README for github.com/pgboyahpgr-commits   Repo name MUST be exactly: pgboyahpgr-commits   File MUST be at the repo root: README.md -->",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pgboyahpgr-commits/pgboyahpgr-commits.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/pgboyahpgr-commits/pgboyahpgr-commits/issues"
+  },
+  "homepage": "https://github.com/pgboyahpgr-commits/pgboyahpgr-commits#readme",
+  "dependencies": {
+    "@resvg/resvg-js": "^2.6.2"
+  }
+}

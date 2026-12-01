@@ -1,0 +1,5 @@
+node_modules/
+assets/checks/
+assets/preview.html
+q.graphql
+*.log
