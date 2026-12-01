@@ -12,8 +12,10 @@
 
 <br/>
 
-<img src="https://img.shields.io/badge/11_public_repos-111827?style=for-the-badge&logo=github&logoColor=white" alt="11 public repos" />
-<img src="https://komarev.com/ghpvc/?username=pgboyahpgr-commits&style=for-the-badge&color=8b5cf6&label=PROFILE+VIEWS" alt="Profile views" />
+<a href="https://github.com/pgboyahpgr-commits?tab=repositories"><img src="https://img.shields.io/badge/open_source-111827?style=for-the-badge&logo=github&logoColor=white" alt="Open source" /></a>
+<img src="https://img.shields.io/badge/local--first-8b5cf6?style=for-the-badge" alt="Local-first" />
+<img src="https://img.shields.io/badge/self--hostable-06b6d4?style=for-the-badge" alt="Self-hostable" />
+<img src="https://komarev.com/ghpvc/?username=pgboyahpgr-commits&style=for-the-badge&color=6d28d9&label=PROFILE+VIEWS" alt="Profile views" />
 
 <br/><br/>
 
