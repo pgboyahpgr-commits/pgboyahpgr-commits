@@ -53,16 +53,12 @@ Most of my work comes down to one idea: **your data should stay on your device.*
 
 <div align="center">
 
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=pgboyahpgr-commits&show_icons=true&hide_border=true&bg_color=0D1117&title_color=8B5CF6&icon_color=06B6D4&text_color=C9D1D9&include_all_commits=true&count_private=true" alt="GitHub stats" />
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pgboyahpgr-commits&layout=compact&hide_border=true&bg_color=0D1117&title_color=8B5CF6&text_color=C9D1D9&langs_count=8" alt="Top languages" />
+<img height="160" src="https://github-readme-stats-one.vercel.app/api?username=pgboyahpgr-commits&show_icons=true&hide_border=true&bg_color=0D1117&title_color=8B5CF6&icon_color=06B6D4&text_color=C9D1D9&include_all_commits=true&count_private=true" alt="GitHub stats" />
+<img height="160" src="https://github-readme-stats-one.vercel.app/api/top-langs/?username=pgboyahpgr-commits&layout=compact&hide_border=true&bg_color=0D1117&title_color=8B5CF6&text_color=C9D1D9&langs_count=8" alt="Top languages" />
 
 <br/>
 
 <img src="https://streak-stats.demolab.com?user=pgboyahpgr-commits&hide_border=true&background=0D1117&stroke=8B5CF6&ring=06B6D4&fire=F59E0B&currStreakLabel=8B5CF6&sideLabels=C9D1D9&dates=8B949E" alt="Streak" />
-
-<br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=pgboyahpgr-commits&bg_color=0D1117&color=06B6D4&line=8B5CF6&point=FFFFFF&area=true&hide_border=true" width="100%" alt="Activity graph" />
 
 </div>
 

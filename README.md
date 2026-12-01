@@ -205,42 +205,25 @@ A collection of YouTube API utilities and helpers.
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=pgboyahpgr-commits&show_icons=true&hide_border=true&bg_color=0d1117&title_color=8b5cf6&icon_color=06b6d4&text_color=c9d1d9&include_all_commits=true&count_private=true" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=pgboyahpgr-commits&show_icons=true&hide_border=true&bg_color=ffffff&title_color=6d28d9&icon_color=0891b2&text_color=1f2937&include_all_commits=true&count_private=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=pgboyahpgr-commits&show_icons=true&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub stats" />
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=pgboyahpgr-commits&layout=compact&hide_border=true&bg_color=0d1117&title_color=8b5cf6&text_color=c9d1d9&langs_count=8" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=pgboyahpgr-commits&layout=compact&hide_border=true&bg_color=ffffff&title_color=6d28d9&text_color=1f2937&langs_count=8" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pgboyahpgr-commits&layout=compact&hide_border=true&langs_count=8" alt="Top languages" />
-</picture>
+<img height="170" src="https://github-readme-stats-one.vercel.app/api?username=pgboyahpgr-commits&show_icons=true&hide_border=true&bg_color=0D1117&title_color=8B5CF6&icon_color=06B6D4&text_color=C9D1D9&include_all_commits=true&count_private=true&rank_icon=github" alt="GitHub stats" />
+<img height="170" src="https://github-readme-stats-one.vercel.app/api/top-langs/?username=pgboyahpgr-commits&layout=compact&hide_border=true&bg_color=0D1117&title_color=8B5CF6&text_color=C9D1D9&langs_count=8" alt="Top languages" />
+
+<br/><br/>
+
+<img src="https://streak-stats.demolab.com?user=pgboyahpgr-commits&hide_border=true&background=0D1117&stroke=8B5CF6&ring=06B6D4&fire=F59E0B&currStreakLabel=8B5CF6&sideLabels=C9D1D9&dates=8B949E" alt="Streak" />
+
+<br/><br/>
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=pgboyahpgr-commits&theme=github_dark" width="100%" alt="Profile summary" />
 
 <br/>
 
-<img src="https://streak-stats.demolab.com?user=pgboyahpgr-commits&hide_border=true&background=0D1117&stroke=8B5CF6&ring=06B6D4&fire=F59E0B&currStreakLabel=8B5CF6&sideLabels=c9d1d9&dates=8b949e" alt="Streak" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=pgboyahpgr-commits&theme=github_dark" width="49%" alt="Repos per language" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=pgboyahpgr-commits&theme=github_dark&utcOffset=5.5" width="49%" alt="Productive time" />
 
-<br/>
+<br/><br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=pgboyahpgr-commits&bg_color=0D1117&color=06B6D4&line=8B5CF6&point=FFFFFF&area=true&hide_border=true" width="100%" alt="Contribution graph" />
-
-<br/>
-
-<img src="https://github-profile-trophy.vercel.app/?username=pgboyahpgr-commits&theme=algolia&no-frame=true&no-bg=true&column=7&margin-w=8&margin-h=8" alt="Trophies" />
-
-</div>
-
----
-
-<div align="center">
-
-### 🐍 Watch the snake eat my contributions
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/pgboyahpgr-commits/pgboyahpgr-commits/output/snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/pgboyahpgr-commits/pgboyahpgr-commits/output/snake.svg" />
-  <img alt="Contribution snake" src="https://raw.githubusercontent.com/pgboyahpgr-commits/pgboyahpgr-commits/output/snake.svg" width="100%" />
-</picture>
+<img src="https://github-profile-trophy-rust.vercel.app/?username=pgboyahpgr-commits&theme=algolia&no-frame=true&no-bg=true&column=7&margin-w=8&margin-h=8" alt="Trophies" />
 
 </div>
 
