@@ -20,17 +20,17 @@
     <animate attributeName="opacity" values="0.35;1;0.35" dur="3s" begin="0.0s" repeatCount="indefinite"/>
   </circle>
   <text x="42" y="74" font-family="ui-sans-serif,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="13" fill="#8b949e">Public repositories</text>
-  <text x="436" y="74" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="14" font-weight="700" fill="#22d3ee">12</text>
+  <text x="436" y="74" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="14" font-weight="700" fill="#22d3ee">13</text>
   <circle cx="28" cy="104" r="3.5" fill="#a78bfa">
     <animate attributeName="opacity" values="0.35;1;0.35" dur="3s" begin="0.9s" repeatCount="indefinite"/>
   </circle>
   <text x="42" y="108" font-family="ui-sans-serif,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="13" fill="#8b949e">Total stars earned</text>
-  <text x="436" y="108" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="14" font-weight="700" fill="#a78bfa">3</text>
+  <text x="436" y="108" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="14" font-weight="700" fill="#a78bfa">0</text>
   <circle cx="28" cy="138" r="3.5" fill="#34d399">
     <animate attributeName="opacity" values="0.35;1;0.35" dur="3s" begin="1.8s" repeatCount="indefinite"/>
   </circle>
   <text x="42" y="142" font-family="ui-sans-serif,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="13" fill="#8b949e">Commits (last year)</text>
-  <text x="436" y="142" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="14" font-weight="700" fill="#34d399">33</text>
+  <text x="436" y="142" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="14" font-weight="700" fill="#34d399">22</text>
   <circle cx="28" cy="172" r="3.5" fill="#fbbf24">
     <animate attributeName="opacity" values="0.35;1;0.35" dur="3s" begin="2.7s" repeatCount="indefinite"/>
   </circle>
@@ -45,5 +45,5 @@
     <animate attributeName="opacity" values="0.35;1;0.35" dur="3s" begin="4.5s" repeatCount="indefinite"/>
   </circle>
   <text x="42" y="244" font-family="ui-sans-serif,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="13" fill="#8b949e">Active days</text>
-  <text x="436" y="244" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="14" font-weight="700" fill="#60a5fa">13</text>
+  <text x="436" y="244" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="14" font-weight="700" fill="#60a5fa">15</text>
 </svg>

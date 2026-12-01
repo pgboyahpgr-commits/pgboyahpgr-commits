@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="380" height="130" viewBox="0 0 380 130" role="img" aria-label="Streak: 1 current, 2 best">
+<svg xmlns="http://www.w3.org/2000/svg" width="380" height="130" viewBox="0 0 380 130" role="img" aria-label="Streak: 1 current, 3 best">
   <defs>
     
   <linearGradient id="gk" x1="0%" y1="0%" x2="100%" y2="100%">
@@ -26,6 +26,6 @@
   </g>
   <text x="190" y="94" text-anchor="middle" font-family="ui-sans-serif,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12" fill="#8b949e">CURRENT STREAK</text>
   <line x1="90" y1="106" x2="290" y2="106" stroke="#21262d"/>
-  <text x="90" y="122" font-family="ui-sans-serif,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="11" fill="#8b949e">Best: <tspan fill="#22d3ee" font-weight="700">2 days</tspan></text>
-  <text x="290" y="122" text-anchor="end" font-family="ui-sans-serif,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="11" fill="#8b949e">Active: <tspan fill="#a78bfa" font-weight="700">13</tspan></text>
+  <text x="90" y="122" font-family="ui-sans-serif,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="11" fill="#8b949e">Best: <tspan fill="#22d3ee" font-weight="700">3 days</tspan></text>
+  <text x="290" y="122" text-anchor="end" font-family="ui-sans-serif,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="11" fill="#8b949e">Active: <tspan fill="#a78bfa" font-weight="700">15</tspan></text>
 </svg>
