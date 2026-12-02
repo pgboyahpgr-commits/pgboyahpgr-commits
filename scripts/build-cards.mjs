@@ -89,33 +89,33 @@ const hero = `<svg xmlns="http://www.w3.org/2000/svg" width="${heroW}" height="$
     <rect x="0" y="0" width="${heroW}" height="4" fill="url(#g1)"/>
   </g>
 
-  <text x="48" y="80" font-family="${FONT}" font-size="15" fill="#8b5cf6" letter-spacing="3" font-weight="600">
+  <text x="48" y="68" font-family="${FONT}" font-size="14" fill="#8b5cf6" letter-spacing="3.5" font-weight="600">
     GEETHU DINO
     <animate attributeName="opacity" values="0.55;1;0.55" dur="5s" repeatCount="indefinite"/>
   </text>
 
-  <text x="48" y="136" font-family="${FONT}" font-size="39" font-weight="800" fill="#f8fafc">
-    I build <tspan fill="url(#g1)">local-first</tspan> software
+  <text x="48" y="124" font-family="${FONT}" font-size="36" font-weight="800" fill="#f8fafc">
+    Hey, I'm building <tspan fill="url(#g1)">local-first</tspan> software
   </text>
 
-  <text x="48" y="184" font-family="${MONO}" font-size="17" fill="#94a3b8">
+  <text x="48" y="172" font-family="${MONO}" font-size="16.5" fill="#94a3b8">
     <tspan>› </tspan><tspan fill="#22d3ee">$</tspan>
-    <tspan fill="#e2e8f0">ship --offline --yours</tspan>
+    <tspan fill="#e2e8f0"> ship --offline --yours</tspan>
   </text>
-  <rect x="279" y="169" width="9" height="19" rx="1.5" fill="#8b5cf6">
+  <rect x="286" y="155" width="9" height="19" rx="1.5" fill="#8b5cf6">
     <animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;0.45;0.5;0.95;1" dur="1.1s" repeatCount="indefinite"/>
   </rect>
 
-  <text x="48" y="222" font-family="${FONT}" font-size="14" fill="#64748b">
+  <text x="48" y="214" font-family="${FONT}" font-size="14" fill="#64748b">
     TypeScript · Python · Dart · Self-hostable · No cloud required
   </text>
 
-  <g transform="translate(760,96)">
-    <rect width="196" height="62" rx="12" fill="#111827" stroke="#1f2937"/>
-    <text x="16" y="26" font-family="${FONT}" font-size="11" fill="#64748b" letter-spacing="1.5">REPOSITORIES</text>
-    <text x="16" y="50" font-family="${MONO}" font-size="22" font-weight="700" fill="#22d3ee">${publicRepos.length}</text>
-    <text x="110" y="26" font-family="${FONT}" font-size="11" fill="#64748b" letter-spacing="1.5">STARS</text>
-    <text x="110" y="50" font-family="${MONO}" font-size="22" font-weight="700" fill="#a78bfa">${totalStars}</text>
+  <g transform="translate(748,164)">
+    <rect width="204" height="62" rx="12" fill="#111827" stroke="#1f2937"/>
+    <text x="18" y="26" font-family="${FONT}" font-size="10.5" fill="#64748b" letter-spacing="1.4">REPOSITORIES</text>
+    <text x="18" y="50" font-family="${MONO}" font-size="21" font-weight="700" fill="#22d3ee">${publicRepos.length}</text>
+    <text x="116" y="26" font-family="${FONT}" font-size="10.5" fill="#64748b" letter-spacing="1.4">STARS</text>
+    <text x="116" y="50" font-family="${MONO}" font-size="21" font-weight="700" fill="#a78bfa">${totalStars}</text>
   </g>
 </svg>`;
 
