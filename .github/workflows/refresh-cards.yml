@@ -60,10 +60,49 @@ jobs:
       - name: Rebuild SVG cards
         run: node scripts/build-cards.mjs
 
+      - name: Fetch latest commit per repo
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          OWNER: ${{ github.repository_owner }}
+        run: |
+          node -e '
+            const fs = require("fs");
+            (async () => {
+              const repos = JSON.parse(fs.readFileSync("data-repos.json", "utf8"));
+              const headers = { Authorization: `Bearer ${process.env.GH_TOKEN}`, Accept: "application/vnd.github+json" };
+              const out = [];
+              for (const r of repos) {
+                if (r.name.toLowerCase() === process.env.OWNER.toLowerCase()) continue;
+                const res = await fetch(`https://api.github.com/repos/${r.full_name}/commits?per_page=20`, { headers });
+                if (!res.ok) continue;
+                const commits = await res.json();
+                if (!commits.length) continue;
+                // ignore commits that only touch the README, so doc-only edits do not fake activity
+                const real = commits.find(c => !/^(add|update|fix spelling in)\s+readme/i.test((c.commit.message || "").split("\n")[0].trim())) || commits[0];
+                out.push({
+                  name: r.name,
+                  lang: r.language,
+                  desc: r.description,
+                  private: r.private,
+                  stars: r.stargazers_count,
+                  homepage: r.homepage,
+                  lastCommit: real.commit.author.date,
+                  message: (real.commit.message || "").split("\n")[0].trim(),
+                  sha: real.sha.slice(0, 7)
+                });
+              }
+              out.sort((a, b) => new Date(b.lastCommit) - new Date(a.lastCommit));
+              fs.writeFileSync("data-commits.json", JSON.stringify(out, null, 2));
+            })();
+          '
+
+      - name: Rebuild changed-project cards
+        run: node scripts/build-now.mjs
+
       - name: Commit if changed
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/cards
-          git diff --quiet --cached || git commit -m "Refresh profile cards"
+          git add assets/cards README.md data-commits.json
+          git diff --quiet --cached || git commit -m "Refresh profile cards and latest-project ranking"
           git push

@@ -1,0 +1,224 @@
+﻿[
+    {
+        "name":  "heychats",
+        "lang":  "Kotlin",
+        "desc":  null,
+        "topics":  [
+
+                   ],
+        "stars":  0,
+        "homepage":  null,
+        "private":  null,
+        "lastCommit":  "2026-12-01T23:55:39Z",
+        "message":  "Add a Downloads section pointing at the release",
+        "sha":  "077f649"
+    },
+    {
+        "name":  "sagaflow",
+        "lang":  "TypeScript",
+        "desc":  "Self-hostable, multi-tenant workflow \u0026 saga orchestration engine (v8) with pluggable storage, compensation, SSE streaming and a React operator UI.",
+        "topics":  [
+                       "distributed-systems",
+                       "hono",
+                       "react",
+                       "saga-orchestration",
+                       "self-hosted",
+                       "sqlite",
+                       "typescript",
+                       "workflow-engine"
+                   ],
+        "stars":  0,
+        "homepage":  "https://sagaflow.vercel.app",
+        "private":  null,
+        "lastCommit":  "2026-11-17T07:17:55Z",
+        "message":  "docs: add production screenshots of the studio and DAG builder",
+        "sha":  "d6a2937"
+    },
+    {
+        "name":  "heyvoices",
+        "lang":  "TypeScript",
+        "desc":  "Fully-local AI voice studio - clone any voice from a few seconds of audio or video, generate speech in 25+ languages, design new voices. 100% local, no cloud.",
+        "topics":  [
+                       "ai-voice",
+                       "electron",
+                       "fastapi",
+                       "local-first",
+                       "text-to-speech",
+                       "tts",
+                       "voice-cloning"
+                   ],
+        "stars":  0,
+        "homepage":  null,
+        "private":  null,
+        "lastCommit":  "2026-10-17T09:12:45Z",
+        "message":  "Release 0.3.1: version bump + download links",
+        "sha":  "fd0671c"
+    },
+    {
+        "name":  "puddiesgenies",
+        "lang":  "PHP",
+        "desc":  "A web-based digital menu for restaurants - clean, mobile-first and easy to update.",
+        "topics":  [
+                       "menu",
+                       "php",
+                       "restaurant",
+                       "web-app"
+                   ],
+        "stars":  0,
+        "homepage":  "https://puddisgenies.ct.ws/?i=1",
+        "private":  null,
+        "lastCommit":  "2026-10-17T03:58:32Z",
+        "message":  "Add tagline for SmakAI project",
+        "sha":  "7aa2633"
+    },
+    {
+        "name":  "skilly",
+        "lang":  "HTML",
+        "desc":  "Skilly - webtoons, stories and narration. A reading experience with built-in narration.",
+        "topics":  [
+                       "html",
+                       "narration",
+                       "reading",
+                       "web-app",
+                       "webtoons"
+                   ],
+        "stars":  0,
+        "homepage":  null,
+        "private":  null,
+        "lastCommit":  "2026-10-02T16:23:19Z",
+        "message":  "Add deployment notes",
+        "sha":  "afe8f0f"
+    },
+    {
+        "name":  "qlues",
+        "lang":  null,
+        "desc":  "An AI-powered IDE that runs entirely in the browser - write, explain and refactor code with AI.",
+        "topics":  [
+                       "ai",
+                       "code-editor",
+                       "ide",
+                       "javascript",
+                       "web-ide"
+                   ],
+        "stars":  0,
+        "homepage":  null,
+        "private":  null,
+        "lastCommit":  "2026-08-20T06:42:25Z",
+        "message":  "Initial commit",
+        "sha":  "5e110de"
+    },
+    {
+        "name":  "HeyBrowser",
+        "lang":  "Dart",
+        "desc":  "A lightweight cross-platform browser built with Flutter - fast, private and low on resources.",
+        "topics":  [
+                       "android",
+                       "browser",
+                       "dart",
+                       "flutter",
+                       "privacy",
+                       "windows"
+                   ],
+        "stars":  0,
+        "homepage":  null,
+        "private":  null,
+        "lastCommit":  "2026-08-10T01:41:46Z",
+        "message":  "Hey Browser - Privacy-first browser built with Flutter \u0026 Rust. Ad blocking, tracker protection, WebView2 rendering, password vault, download manager, devtools.",
+        "sha":  "780beb3"
+    },
+    {
+        "name":  "ytapis",
+        "lang":  "Makefile",
+        "desc":  "A collection of YouTube API tools and helper utilities for search, metadata and media.",
+        "topics":  [
+                       "api",
+                       "tooling",
+                       "utilities",
+                       "youtube-api"
+                   ],
+        "stars":  0,
+        "homepage":  null,
+        "private":  null,
+        "lastCommit":  "2026-08-09T22:14:53Z",
+        "message":  "Gitignore rust/target",
+        "sha":  "47ed3a2"
+    },
+    {
+        "name":  "siteaudit",
+        "lang":  "JavaScript",
+        "desc":  "Audit any website\u0027s performance, SEO and technical health with clear, actionable reports.",
+        "topics":  [
+                       "javascript",
+                       "performance",
+                       "seo",
+                       "web-tools",
+                       "website-audit"
+                   ],
+        "stars":  0,
+        "homepage":  "https://siteaudit-six.vercel.app/",
+        "private":  null,
+        "lastCommit":  "2026-08-07T15:12:12Z",
+        "message":  "Fix Gemini auto-detect for AQ. token format, add fallback provider testing",
+        "sha":  "a50f0ad"
+    },
+    {
+        "name":  "codeshare-platform",
+        "lang":  "TypeScript",
+        "desc":  "Real-time collaborative code sharing and editing in the browser.",
+        "topics":  [
+                       "code-editor",
+                       "collaboration",
+                       "react",
+                       "realtime",
+                       "typescript"
+                   ],
+        "stars":  0,
+        "homepage":  "https://codeshares-swart.vercel.app",
+        "private":  null,
+        "lastCommit":  "2026-08-04T20:49:30Z",
+        "message":  "feat(frontend): add community page, multi-file editor, live preview, and social sharing",
+        "sha":  "105ce6a"
+    },
+    {
+        "name":  "heysongershtg",
+        "lang":  null,
+        "desc":  "HeySongers - free open-source music streaming for Android \u0026 Windows. Stream any song, download offline, no ads. A Spotify alternative built with Flutter.",
+        "topics":  [
+                       "android",
+                       "flutter",
+                       "flutter-app",
+                       "free-music-streaming",
+                       "music-player",
+                       "offline-music",
+                       "open-source",
+                       "spotify-alternative",
+                       "windows",
+                       "youtube-music"
+                   ],
+        "stars":  3,
+        "homepage":  null,
+        "private":  null,
+        "lastCommit":  "2026-07-25T23:09:14Z",
+        "message":  "Fix sitemap: remove cross-domain URLs, keep only Pages site",
+        "sha":  "068c4c1"
+    },
+    {
+        "name":  "chatslovelys",
+        "lang":  "JavaScript",
+        "desc":  "A peer-to-peer chat app for privacy-conscious users, with the features you expect from a modern messenger.",
+        "topics":  [
+                       "chat",
+                       "javascript",
+                       "messaging",
+                       "p2p",
+                       "privacy",
+                       "webrtc"
+                   ],
+        "stars":  0,
+        "homepage":  null,
+        "private":  null,
+        "lastCommit":  "2026-06-26T19:11:49Z",
+        "message":  "Initial commit",
+        "sha":  "aaab14b"
+    }
+]
