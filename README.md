@@ -129,21 +129,11 @@ Both are the kinds of problems that normally require a cloud bill.
 
 ---
 
-## 📖 skilly
+## 📖 Story apps
 
 **Webtoons, serialised fiction and narrated stories** — with a monetisation model that doesn't interrupt reading. Guest access, optional accounts, non-blocking ads.
 
-<table>
-<tr>
-<td width="33%" align="center"><img src="./assets/shots/skilly-discover.png" width="220" alt="Skilly discovery screen" /><br/><sub><b>Discover</b></sub></td>
-<td width="33%" align="center"><img src="./assets/shots/skilly-reader.png" width="220" alt="Skilly story reader" /><br/><sub><b>Read</b></sub></td>
-<td width="33%" align="center"><img src="./assets/shots/skilly-comic.png" width="220" alt="Skilly comic reader" /><br/><sub><b>Comics</b></sub></td>
-</tr>
-</table>
-
-<p align="center">
-  <a href="https://pgboyahpgr-commits.github.io/skilly/"><img src="https://img.shields.io/badge/%E2%96%B6_Visit_the_site-06b6d4?style=for-the-badge" alt="Visit site" /></a>
-</p>
+<sub>Live at <a href="https://pgboyahpgr-commits.github.io/skilly/">pgboyahpgr-commits.github.io/skilly</a></sub>
 
 ---
 
