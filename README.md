@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/cards/hero.svg" width="100%" alt="Geethu Dino — I build local-first software" />
+<img src="./assets/cards/hero.svg" width="100%" alt="Geethu Dino — Hey, I'm building local-first software" />
 
 <a href="https://github.com/pgboyahpgr-commits?tab=repositories"><img src="https://img.shields.io/badge/12_public_repos-111827?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" /></a>
 <img src="https://img.shields.io/badge/local--first-8b5cf6?style=for-the-badge" alt="Local-first" />
