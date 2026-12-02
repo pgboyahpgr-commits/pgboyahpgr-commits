@@ -37,7 +37,7 @@
 
   <text x="36" y="92" font-family="ui-sans-serif,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="32" font-weight="800" fill="#f8fafc">heychats</text>
 
-  <text x="36" y="126" font-family="ui-sans-serif,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="14.5" fill="#94a3b8">no description yet</text>
+  <text x="36" y="126" font-family="ui-sans-serif,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="14.5" fill="#94a3b8">A modern chat app for Android - clean design, fast messaging and local-first</text><text x="36" y="148" font-family="ui-sans-serif,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="14.5" fill="#94a3b8">storage.</text>
 
   <g transform="translate(36,174)">
     

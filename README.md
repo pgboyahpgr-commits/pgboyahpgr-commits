@@ -19,7 +19,7 @@
 
 <!-- NOW:START -->
 <p align="center">
-  <a href="https://github.com/pgboyahpgr-commits/heychats"><img src="./assets/cards/latest.svg" width="100%" alt="heychats — latest project" /></a>
+  <a href="https://github.com/pgboyahpgr-commits/heychats"><img src="./assets/cards/latest.svg" width="100%" alt="heychats — A modern chat app for Android - clean design, fast messaging and local-first storage." /></a>
 </p>
 
 <p align="center">
