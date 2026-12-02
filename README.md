@@ -129,14 +129,6 @@ Both are the kinds of problems that normally require a cloud bill.
 
 ---
 
-## 📖 Story apps
-
-**Webtoons, serialised fiction and narrated stories** — with a monetisation model that doesn't interrupt reading. Guest access, optional accounts, non-blocking ads.
-
-<sub>Live at <a href="https://pgboyahpgr-commits.github.io/skilly/">pgboyahpgr-commits.github.io/skilly</a></sub>
-
----
-
 ## 🗂️ Everything else
 
 <table>
