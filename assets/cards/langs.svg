@@ -18,50 +18,50 @@
   
   <text x="22" y="73" font-family="ui-sans-serif,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12.5" fill="#c9d1d9">TypeScript</text>
   <rect x="128" y="62" width="310" height="12" rx="6" fill="#161b22"/>
-  <rect x="128" y="62" width="121.9" height="12" rx="6" fill="#3178C6">
+  <rect x="128" y="62" width="118.1" height="12" rx="6" fill="#3178C6">
     <animate attributeName="opacity" values="0.72;1;0.72" dur="3.0s" repeatCount="indefinite"/>
   </rect>
-  <text x="438" y="73" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="11.5" fill="#8b949e">39.3%</text>
+  <text x="438" y="73" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="11.5" fill="#8b949e">38.1%</text>
   <text x="22" y="107" font-family="ui-sans-serif,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12.5" fill="#c9d1d9">JavaScript</text>
   <rect x="128" y="96" width="310" height="12" rx="6" fill="#161b22"/>
-  <rect x="128" y="96" width="59.3" height="12" rx="6" fill="#F7DF1E">
+  <rect x="128" y="96" width="59.2" height="12" rx="6" fill="#F7DF1E">
     <animate attributeName="opacity" values="0.72;1;0.72" dur="3.3s" repeatCount="indefinite"/>
   </rect>
   <text x="438" y="107" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="11.5" fill="#8b949e">19.1%</text>
   <text x="22" y="141" font-family="ui-sans-serif,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12.5" fill="#c9d1d9">Kotlin</text>
   <rect x="128" y="130" width="310" height="12" rx="6" fill="#161b22"/>
-  <rect x="128" y="130" width="28.8" height="12" rx="6" fill="#A97BFF">
+  <rect x="128" y="130" width="35.9" height="12" rx="6" fill="#A97BFF">
     <animate attributeName="opacity" values="0.72;1;0.72" dur="3.6s" repeatCount="indefinite"/>
   </rect>
-  <text x="438" y="141" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="11.5" fill="#8b949e">9.3%</text>
+  <text x="438" y="141" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="11.5" fill="#8b949e">11.6%</text>
   <text x="22" y="175" font-family="ui-sans-serif,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12.5" fill="#c9d1d9">Python</text>
   <rect x="128" y="164" width="310" height="12" rx="6" fill="#161b22"/>
-  <rect x="128" y="164" width="22.4" height="12" rx="6" fill="#3776AB">
+  <rect x="128" y="164" width="21.7" height="12" rx="6" fill="#3776AB">
     <animate attributeName="opacity" values="0.72;1;0.72" dur="3.9s" repeatCount="indefinite"/>
   </rect>
-  <text x="438" y="175" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="11.5" fill="#8b949e">7.2%</text>
+  <text x="438" y="175" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="11.5" fill="#8b949e">7.0%</text>
   <text x="22" y="209" font-family="ui-sans-serif,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12.5" fill="#c9d1d9">Dart</text>
   <rect x="128" y="198" width="310" height="12" rx="6" fill="#161b22"/>
-  <rect x="128" y="198" width="19.9" height="12" rx="6" fill="#0175C2">
+  <rect x="128" y="198" width="19.2" height="12" rx="6" fill="#0175C2">
     <animate attributeName="opacity" values="0.72;1;0.72" dur="4.2s" repeatCount="indefinite"/>
   </rect>
-  <text x="438" y="209" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="11.5" fill="#8b949e">6.4%</text>
+  <text x="438" y="209" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="11.5" fill="#8b949e">6.2%</text>
   <text x="22" y="243" font-family="ui-sans-serif,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12.5" fill="#c9d1d9">C++</text>
   <rect x="128" y="232" width="310" height="12" rx="6" fill="#161b22"/>
-  <rect x="128" y="232" width="10.5" height="12" rx="6" fill="#F34B7D">
+  <rect x="128" y="232" width="10.2" height="12" rx="6" fill="#F34B7D">
     <animate attributeName="opacity" values="0.72;1;0.72" dur="4.5s" repeatCount="indefinite"/>
   </rect>
-  <text x="438" y="243" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="11.5" fill="#8b949e">3.4%</text>
+  <text x="438" y="243" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="11.5" fill="#8b949e">3.3%</text>
   <text x="22" y="277" font-family="ui-sans-serif,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12.5" fill="#c9d1d9">PHP</text>
   <rect x="128" y="266" width="310" height="12" rx="6" fill="#161b22"/>
-  <rect x="128" y="266" width="7.6" height="12" rx="6" fill="#777BB4">
+  <rect x="128" y="266" width="7.4" height="12" rx="6" fill="#777BB4">
     <animate attributeName="opacity" values="0.72;1;0.72" dur="4.8s" repeatCount="indefinite"/>
   </rect>
-  <text x="438" y="277" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="11.5" fill="#8b949e">2.5%</text>
+  <text x="438" y="277" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="11.5" fill="#8b949e">2.4%</text>
   <text x="22" y="311" font-family="ui-sans-serif,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12.5" fill="#c9d1d9">Rust</text>
   <rect x="128" y="300" width="310" height="12" rx="6" fill="#161b22"/>
-  <rect x="128" y="300" width="7.5" height="12" rx="6" fill="#DEA584">
+  <rect x="128" y="300" width="7.3" height="12" rx="6" fill="#DEA584">
     <animate attributeName="opacity" values="0.72;1;0.72" dur="5.1s" repeatCount="indefinite"/>
   </rect>
-  <text x="438" y="311" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="11.5" fill="#8b949e">2.4%</text>
+  <text x="438" y="311" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="11.5" fill="#8b949e">2.3%</text>
 </svg>

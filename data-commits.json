@@ -6,9 +6,9 @@
     "private": false,
     "stars": 0,
     "homepage": "https://github.com/pgboyahpgr-commits/heychats/releases/latest",
-    "lastCommit": "2026-12-01T23:55:39Z",
-    "message": "Add a Downloads section pointing at the release",
-    "sha": "077f649"
+    "lastCommit": "2026-12-02T20:18:46Z",
+    "message": "Add the remaining-work analysis",
+    "sha": "6d4653a"
   },
   {
     "name": "sagaflow",
