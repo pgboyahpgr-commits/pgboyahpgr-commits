@@ -1,5 +1,27 @@
 [
   {
+    "name": "yesitshere",
+    "lang": "TypeScript",
+    "desc": "yesitshere — a kinder neighbourhood lost & found with smart matches and a private proof room",
+    "private": false,
+    "stars": 0,
+    "homepage": "",
+    "lastCommit": "2026-12-10T09:36:34Z",
+    "message": "Remove temporary screenshot scripts",
+    "sha": "fb5e1b7"
+  },
+  {
+    "name": "relay-swarm",
+    "lang": "JavaScript",
+    "desc": "Relay - human-led emergency response & supply-chain logistics console. Live weather/seismic/road feeds, deterministic agent roles, explicit commander approval.",
+    "private": false,
+    "stars": 0,
+    "homepage": null,
+    "lastCommit": "2026-12-10T08:41:12Z",
+    "message": "Redesign the console, add bring-your-own-key Gemini agents and a settings page",
+    "sha": "e13813a"
+  },
+  {
     "name": "heychats",
     "lang": "Kotlin",
     "desc": "A modern chat app for Android - clean design, fast messaging and local-first storage.",

@@ -19,7 +19,7 @@
 
 <!-- NOW:START -->
 <p align="center">
-  <a href="https://github.com/pgboyahpgr-commits/heychats"><img src="./assets/cards/latest.svg" width="100%" alt="heychats — A modern chat app for Android - clean design, fast messaging and local-first storage." /></a>
+  <a href="https://github.com/pgboyahpgr-commits/yesitshere"><img src="./assets/cards/latest.svg" width="100%" alt="yesitshere — yesitshere — a kinder neighbourhood lost &amp; found with smart matches and a private proof room" /></a>
 </p>
 
 <p align="center">
@@ -27,9 +27,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/pgboyahpgr-commits/sagaflow"><img src="./assets/cards/next-1.svg" width="32%" alt="sagaflow · 3 weeks ago" /></a>
-  <a href="https://github.com/pgboyahpgr-commits/heyvoices"><img src="./assets/cards/next-2.svg" width="32%" alt="heyvoices · 1 month ago" /></a>
-  <a href="https://github.com/pgboyahpgr-commits/puddiesgenies"><img src="./assets/cards/next-3.svg" width="32%" alt="puddiesgenies · 1 month ago" /></a>
+  <a href="https://github.com/pgboyahpgr-commits/relay-swarm"><img src="./assets/cards/next-1.svg" width="32%" alt="relay-swarm · today" /></a>
+  <a href="https://github.com/pgboyahpgr-commits/heychats"><img src="./assets/cards/next-2.svg" width="32%" alt="heychats · 1 week ago" /></a>
+  <a href="https://github.com/pgboyahpgr-commits/sagaflow"><img src="./assets/cards/next-3.svg" width="32%" alt="sagaflow · 3 weeks ago" /></a>
 </p>
 
 <sub>Rebuilt from the newest commits — the newest project up top, the next three below. README-only commits are ignored, so this always reflects real code work.</sub>
