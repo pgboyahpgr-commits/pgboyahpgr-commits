@@ -27,7 +27,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/pgboyahpgr-commits/relay-swarm"><img src="./assets/cards/next-1.svg" width="32%" alt="relay-swarm · today" /></a>
+  <a href="https://github.com/pgboyahpgr-commits/relay-swarm"><img src="./assets/cards/next-1.svg" width="32%" alt="relay-swarm · yesterday" /></a>
   <a href="https://github.com/pgboyahpgr-commits/heychats"><img src="./assets/cards/next-2.svg" width="32%" alt="heychats · 1 week ago" /></a>
   <a href="https://github.com/pgboyahpgr-commits/sagaflow"><img src="./assets/cards/next-3.svg" width="32%" alt="sagaflow · 3 weeks ago" /></a>
 </p>
