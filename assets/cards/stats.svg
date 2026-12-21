@@ -30,12 +30,12 @@
     <animate attributeName="opacity" values="0.35;1;0.35" dur="3s" begin="1.8s" repeatCount="indefinite"/>
   </circle>
   <text x="42" y="142" font-family="ui-sans-serif,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="13" fill="#8b949e">Commits (last year)</text>
-  <text x="436" y="142" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="14" font-weight="700" fill="#34d399">79</text>
+  <text x="436" y="142" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="14" font-weight="700" fill="#34d399">81</text>
   <circle cx="28" cy="172" r="3.5" fill="#fbbf24">
     <animate attributeName="opacity" values="0.35;1;0.35" dur="3s" begin="2.7s" repeatCount="indefinite"/>
   </circle>
   <text x="42" y="176" font-family="ui-sans-serif,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="13" fill="#8b949e">Pull requests</text>
-  <text x="436" y="176" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="14" font-weight="700" fill="#fbbf24">1</text>
+  <text x="436" y="176" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="14" font-weight="700" fill="#fbbf24">7</text>
   <circle cx="28" cy="206" r="3.5" fill="#f472b6">
     <animate attributeName="opacity" values="0.35;1;0.35" dur="3s" begin="3.6s" repeatCount="indefinite"/>
   </circle>
@@ -45,5 +45,5 @@
     <animate attributeName="opacity" values="0.35;1;0.35" dur="3s" begin="4.5s" repeatCount="indefinite"/>
   </circle>
   <text x="42" y="244" font-family="ui-sans-serif,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="13" fill="#8b949e">Active days</text>
-  <text x="436" y="244" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="14" font-weight="700" fill="#60a5fa">18</text>
+  <text x="436" y="244" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="14" font-weight="700" fill="#60a5fa">20</text>
 </svg>

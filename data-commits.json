@@ -1,5 +1,27 @@
 [
   {
+    "name": "qlues",
+    "lang": "HTML",
+    "desc": "An AI-powered IDE that runs entirely in the browser - write, explain and refactor code with AI.",
+    "private": false,
+    "stars": 0,
+    "homepage": null,
+    "lastCommit": "2026-12-21T04:18:41Z",
+    "message": "chore: reconcile with remote initial commit",
+    "sha": "c1cfabc"
+  },
+  {
+    "name": "SkyGlide",
+    "lang": null,
+    "desc": "SkyGlide is a floating Windows voice assistant. Arrange windows, point to controls and approve clicks hands-free. Built-in commands work offline. Android preview included.",
+    "private": false,
+    "stars": 0,
+    "homepage": "https://skyglide.pages.dev",
+    "lastCommit": "2026-12-21T03:57:56Z",
+    "message": "Link the verified RC24 downloads and show app actions in the Android demo",
+    "sha": "c1b6edd"
+  },
+  {
     "name": "yesitshere",
     "lang": "TypeScript",
     "desc": "yesitshere — a kinder neighbourhood lost & found with smart matches and a private proof room",
@@ -75,17 +97,6 @@
     "lastCommit": "2026-10-02T16:23:19Z",
     "message": "Add deployment notes",
     "sha": "afe8f0f"
-  },
-  {
-    "name": "qlues",
-    "lang": null,
-    "desc": "An AI-powered IDE that runs entirely in the browser - write, explain and refactor code with AI.",
-    "private": false,
-    "stars": 0,
-    "homepage": null,
-    "lastCommit": "2026-08-20T06:42:25Z",
-    "message": "Initial commit",
-    "sha": "5e110de"
   },
   {
     "name": "HeyBrowser",

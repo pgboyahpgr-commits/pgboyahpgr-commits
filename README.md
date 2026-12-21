@@ -19,7 +19,7 @@
 
 <!-- NOW:START -->
 <p align="center">
-  <a href="https://github.com/pgboyahpgr-commits/yesitshere"><img src="./assets/cards/latest.svg" width="100%" alt="yesitshere — yesitshere — a kinder neighbourhood lost &amp; found with smart matches and a private proof room" /></a>
+  <a href="https://github.com/pgboyahpgr-commits/qlues"><img src="./assets/cards/latest.svg" width="100%" alt="qlues — An AI-powered IDE that runs entirely in the browser - write, explain and refactor code with AI." /></a>
 </p>
 
 <p align="center">
@@ -27,9 +27,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/pgboyahpgr-commits/relay-swarm"><img src="./assets/cards/next-1.svg" width="32%" alt="relay-swarm · 1 week ago" /></a>
-  <a href="https://github.com/pgboyahpgr-commits/heychats"><img src="./assets/cards/next-2.svg" width="32%" alt="heychats · 2 weeks ago" /></a>
-  <a href="https://github.com/pgboyahpgr-commits/sagaflow"><img src="./assets/cards/next-3.svg" width="32%" alt="sagaflow · 1 month ago" /></a>
+  <a href="https://github.com/pgboyahpgr-commits/SkyGlide"><img src="./assets/cards/next-1.svg" width="32%" alt="SkyGlide · today" /></a>
+  <a href="https://github.com/pgboyahpgr-commits/yesitshere"><img src="./assets/cards/next-2.svg" width="32%" alt="yesitshere · 1 week ago" /></a>
+  <a href="https://github.com/pgboyahpgr-commits/relay-swarm"><img src="./assets/cards/next-3.svg" width="32%" alt="relay-swarm · 1 week ago" /></a>
 </p>
 
 <sub>Rebuilt from the newest commits — the newest project up top, the next three below. README-only commits are ignored, so this always reflects real code work.</sub>
