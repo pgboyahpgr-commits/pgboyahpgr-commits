@@ -27,7 +27,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/pgboyahpgr-commits/SkyGlide"><img src="./assets/cards/next-1.svg" width="32%" alt="SkyGlide · 3 days ago" /></a>
+  <a href="https://github.com/pgboyahpgr-commits/SkyGlide"><img src="./assets/cards/next-1.svg" width="32%" alt="SkyGlide · 4 days ago" /></a>
   <a href="https://github.com/pgboyahpgr-commits/yesitshere"><img src="./assets/cards/next-2.svg" width="32%" alt="yesitshere · 2 weeks ago" /></a>
   <a href="https://github.com/pgboyahpgr-commits/relay-swarm"><img src="./assets/cards/next-3.svg" width="32%" alt="relay-swarm · 2 weeks ago" /></a>
 </p>
