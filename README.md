@@ -28,8 +28,8 @@
 
 <p align="center">
   <a href="https://github.com/pgboyahpgr-commits/SkyGlide"><img src="./assets/cards/next-1.svg" width="32%" alt="SkyGlide · 1 week ago" /></a>
-  <a href="https://github.com/pgboyahpgr-commits/yesitshere"><img src="./assets/cards/next-2.svg" width="32%" alt="yesitshere · 2 weeks ago" /></a>
-  <a href="https://github.com/pgboyahpgr-commits/relay-swarm"><img src="./assets/cards/next-3.svg" width="32%" alt="relay-swarm · 2 weeks ago" /></a>
+  <a href="https://github.com/pgboyahpgr-commits/yesitshere"><img src="./assets/cards/next-2.svg" width="32%" alt="yesitshere · 3 weeks ago" /></a>
+  <a href="https://github.com/pgboyahpgr-commits/relay-swarm"><img src="./assets/cards/next-3.svg" width="32%" alt="relay-swarm · 3 weeks ago" /></a>
 </p>
 
 <sub>Rebuilt from the newest commits — the newest project up top, the next three below. README-only commits are ignored, so this always reflects real code work.</sub>
